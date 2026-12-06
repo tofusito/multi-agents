@@ -1,0 +1,11 @@
+{
+  "source": "model-routing-efficiency-2026-04-26.md (OpenCode session exports; input and cache_read rounded to the nearest 100 tokens as reported; output exact)",
+  "date": "2026-04-26",
+  "calls": {"lite": 3, "standard": 4, "heavy": 0},
+  "models": {"lite": "openai/gpt-5.4-mini", "standard": "openai/gpt-5.4", "heavy": "openai/gpt-5.5"},
+  "workers": {
+    "lite": {"input": 3400, "output": 111, "cache_read": 13300},
+    "standard": {"input": 12300, "output": 575, "cache_read": 15400},
+    "heavy": {"input": 0, "output": 0, "cache_read": 0}
+  }
+}

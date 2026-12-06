@@ -65,7 +65,9 @@ opencode/
 │   └── worker-standard.md
 ├── opencode.json
 ├── reports/
-│   └── model-routing-efficiency-2026-04-26.md
+│   ├── model-routing-efficiency-2026-04-26.md
+│   ├── pilot-2026-04-26.tokens.json
+│   └── prices.template.json
 ├── scripts/
 │   └── install.sh
 └── skills/
