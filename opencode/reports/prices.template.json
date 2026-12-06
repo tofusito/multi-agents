@@ -1,0 +1,7 @@
+{
+  "_note": "USD per 1M tokens. Fill in the provider's current list prices and the date you checked them before publishing any result.",
+  "checked_on": null,
+  "lite": {"input": null, "output": null, "cache_read": null},
+  "standard": {"input": null, "output": null, "cache_read": null},
+  "heavy": {"input": null, "output": null, "cache_read": null}
+}

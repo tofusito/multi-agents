@@ -8,10 +8,10 @@ steps: 12
 permission:
   edit:
     "*": deny
-    "/Users/tofu/.config/opencode/AGENTS.md": allow
-    "/Users/tofu/.config/opencode/opencode.json": allow
-    "/Users/tofu/.config/opencode/agents/**": allow
-    "/Users/tofu/.config/opencode/skills/**": allow
+    "~/.config/opencode/AGENTS.md": allow
+    "~/.config/opencode/opencode.json": allow
+    "~/.config/opencode/agents/**": allow
+    "~/.config/opencode/skills/**": allow
     "AGENTS.md": ask
     "opencode.json": ask
     ".opencode/agents/**": ask
@@ -19,14 +19,14 @@ permission:
   bash:
     "*": ask
     "ls *": allow
-    "find /Users/tofu/.config/opencode/agents*": allow
-    "find /Users/tofu/.config/opencode/skills*": allow
-    "sed * /Users/tofu/.config/opencode/AGENTS.md": allow
-    "sed * /Users/tofu/.config/opencode/opencode.json": allow
-    "rg * /Users/tofu/.config/opencode/agents*": allow
-    "rg * /Users/tofu/.config/opencode/skills*": allow
-    "rg * /Users/tofu/.config/opencode/AGENTS.md": allow
-    "rg * /Users/tofu/.config/opencode/opencode.json": allow
+    "find ~/.config/opencode/agents*": allow
+    "find ~/.config/opencode/skills*": allow
+    "sed * ~/.config/opencode/AGENTS.md": allow
+    "sed * ~/.config/opencode/opencode.json": allow
+    "rg * ~/.config/opencode/agents*": allow
+    "rg * ~/.config/opencode/skills*": allow
+    "rg * ~/.config/opencode/AGENTS.md": allow
+    "rg * ~/.config/opencode/opencode.json": allow
     "opencode --version": allow
     "opencode models*": ask
     "git status*": allow
